@@ -7,7 +7,7 @@
 
 ## 🌐 Live Demo
 
-🌍 [Web Version [(https://your-website-link.com](https://ecowave1.netlify.app/))
+🌍 [Web version ] : https://ecowave1.netlify.app/
 
 ---
 
